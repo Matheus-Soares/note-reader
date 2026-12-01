@@ -9,7 +9,7 @@ from reader.nuinvest_reader import NuInvestReader
 from reader.sinacor_reader import SinacorReader
 
 NUINVEST_NAME = "NuInvest Corretora de Valores S.A"
-ITAU_NAME = "ItaúCorretora de Valores S/A"
+ITAU_NAME = "Itaú Corretora de Valores S/A"
 BTG_NAME = "BTG Pactual CTVM S.A."
 
 
